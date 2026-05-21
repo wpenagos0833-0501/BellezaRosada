@@ -1,0 +1,257 @@
+/* --- Estilos Generales y Color del Body --- */
+body {
+    background-color: #F9B7DC; /* Color rosado original */
+    font-family: 'Verdana', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333333;
+}
+
+#global {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.94);
+    padding: 20px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Cabecera Centrada y Elegante (Título Hermoso) --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #F9B7DC;
+    padding-bottom: 15px;
+}
+
+#logo-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.titulo-principal {
+    margin: 0;
+    font-size: 38px;
+    color: #d14785; /* Un tono fucsia/rosa oscuro muy elegante */
+    font-family: 'Georgia', serif; /* Cambiado a Serif para que se vea más clásico y bonito */
+    font-style: italic;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.subtitulo-proyecto {
+    margin: 2px 0 0 0;
+    background-color: #1e563b; /* Tu color verde */
+    color: white;
+    padding: 3px 10px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    display: inline-block;
+    align-self: flex-start;
+}
+
+#logo2 {
+    width: 160px;
+}
+
+#logo2 img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* --- Menú de Navegación --- */
+#menu {
+    background-color: #333;
+    margin-bottom: 25px;
+    border-radius: 4px;
+}
+
+#menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+#menu ul li {
+    flex: 1;
+    text-align: center;
+}
+
+#menu ul li a {
+    display: block;
+    color: white;
+    padding: 15px 0;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 2px;
+    transition: background 0.3s;
+}
+
+#menu ul li a:hover, #menu ul li a.active {
+    background-color: #F9B7DC;
+    color: #333;
+    font-weight: bold;
+}
+
+/* --- Slider de Imágenes --- */
+.slider-container {
+    position: relative;
+    max-width: 100%;
+    height: 380px;
+    overflow: hidden;
+    margin-bottom: 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.4);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 50%;
+    transition: background 0.2s;
+}
+
+.prev:hover, .next:hover {
+    background-color: #F9B7DC;
+    color: black;
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
+
+/* --- SECCIÓN CATÁLOGO (Grilla de Productos de 3 Columnas) --- */
+.section-desc {
+    color: #666;
+    margin-bottom: 25px;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.products-grid {
+    text-align: center;
+    width: 100%;
+}
+
+.product-card {
+    display: inline-block;
+    width: 29%;
+    margin: 1.8%;
+    background: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    overflow: hidden;
+    vertical-align: top;
+    text-align: left;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.04);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.product-img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-info h3 {
+    margin: 0 0 8px 0;
+    font-size: 15px;
+    color: #222;
+    font-family: 'Verdana', sans-serif;
+}
+
+.product-info .desc {
+    font-size: 12px;
+    color: #666;
+    height: 38px;
+    overflow: hidden;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.product-info .price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #d14785; /* Resalta el precio con el rosa oscuro */
+    margin: 0;
+}
+
+/* --- Pestañas y Contacto --- */
+.tab-content {
+    display: none;
+    padding: 10px 5px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.contact-box {
+    background: white;
+    padding: 20px;
+    border-left: 4px solid #d14785;
+    margin-top: 15px;
+    border-radius: 0 4px 4px 0;
+}
+
+/* --- Footer Ajustado --- */
+footer {
+    margin-top: auto;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    border-radius: 4px;
+}
+
+footer strong {
+    color: #F9B7DC;
+}
+
+.autor {
+    margin: 5px 0 0 0;
+    font-size: 12px;
+    color: #bbb;
+}

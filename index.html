@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belleza Rosada - Catálogo Oficial</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="global">
+        <header>
+            <div id="logo-texto">
+                <h1 class="titulo-principal">Belleza Rosada</h1>
+               
+            </div>
+            <div id="logo2">
+                <img src="img/logo_principal.png" alt="Belleza Rosada Logo">
+            </div>
+        </header>
+
+        <nav id="menu">
+            <ul>
+                <li><a href="#" class="tab-link active" onclick="openTab(event, 'catalogo')">Catálogo</a></li>
+                <li><a href="#" class="tab-link" onclick="openTab(event, 'rutina')">Rutina</a></li>
+                <li><a href="#" class="tab-link" onclick="openTab(event, 'contacto')">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide active">
+                        <img src="img/IMG-20260520-WA0012.jpg" alt="Cosméticos 1">
+                    </div>
+                    <div class="slide">
+                        <img src="img/IMG-20260520-WA0013.jpg" alt="Maquillaje Variado">
+                    </div>
+                    <div class="slide">
+                        <img src="img/IMG-20260520-WA0014.jpg" alt="Marcas de Skincare">
+                    </div>
+                    <div class="slide">
+                        <img src="img/IMG-20260520-WA0015.jpg" alt="Productos Estética">
+                    </div>
+                </div>
+                <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+                <button class="next" onclick="moveSlide(1)">&#10095;</button>
+            </div>
+
+           <section id="catalogo" class="tab-content active">
+                <h2>Catálogo de Maquillaje y Tendencias</h2>
+                <p class="section-desc">Colección premium para resaltar tu estilo y destacar tu brillo natural.</p>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=500" alt="Labial Líquido Mate" class="product-img">
+                        <div class="product-info">
+                            <h3>Labial Líquido Mate</h3>
+                            <p class="desc">Color intenso que cuida tus labios sin resecar durante todo el día.</p>
+                            <p class="price">$28.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500" alt="Paleta de Sombras" class="product-img">
+                        <div class="product-info">
+                            <h3>Paleta de Sombras Nude</h3>
+                            <p class="desc">12 tonos de alta pigmentación ideales para el día y la noche.</p>
+                            <p class="price">$65.000</p>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500" alt="Base Hidratante" class="product-img">
+                        <div class="product-info">
+                            <h3>Base Hidratante Ligera</h3>
+                            <p class="desc">Cobertura media con acabado natural y protección solar integrada.</p>
+                            <p class="price">$48.000</p>
+                        </div>
+                    </div>
+                
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=500" alt="Iluminador Líquido" class="product-img">
+                        <div class="product-info">
+                            <h3>Iluminador Líquido Rose</h3>
+                            <p class="desc">Destellos satinados perfectos para pómulos y puntos de luz.</p>
+                            <p class="price">$29.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=500" alt="Rubor en Crema" class="product-img">
+                        <div class="product-info">
+                            <h3>Rubor en Crema Confort</h3>
+                            <p class="desc">Aporta un toque de color saludable y jugoso a tus mejillas.</p>
+                            <p class="price">$22.000</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="rutina" class="tab-content">
+                <h2>Tu Rutina de Skincare y Cuidado</h2>
+                <p class="section-desc">Productos esenciales para la salud, hidratación y frescura de tu piel y cabello.</p>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=500" alt="Sérum Facial" class="product-img">
+                        <div class="product-info">
+                            <h3>Sérum Ácido Hialurónico</h3>
+                            <p class="desc">Hidratación profunda que rellena líneas finas de expresión.</p>
+                            <p class="price">$45.000</p>
+                        </div>
+                    </div>
+                
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1617897903246-719242758050?w=500" alt="Tónico Facial" class="product-img">
+                        <div class="product-info">
+                            <h3>Tónico Facial Equilibrante</h3>
+                            <p class="desc">Balancea el pH natural del rostro y reduce los poros abiertos.</p>
+                            <p class="price">$25.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500" alt="Gel Limpiador" class="product-img">
+                        <div class="product-info">
+                            <h3>Gel Limpiador Botánico</h3>
+                            <p class="desc">Remueve impurezas y exceso de grasa sin resecar el cutis.</p>
+                            <p class="price">$34.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=500" alt="Protector Solar" class="product-img">
+                        <div class="product-info">
+                            <h3>Protector Solar Mate FPS 50+</h3>
+                            <p class="desc">Protección alta contra rayos UV con un acabado libre de grasa.</p>
+                            <p class="price">$52.000</p>
+                        </div>
+                    </div>
+               
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?w=500" alt="Shampoo" class="product-img">
+                        <div class="product-info">
+                            <h3>Shampoo Orgánico de Coco</h3>
+                            <p class="desc">Limpieza suave libre de sulfatos para cabellos maltratados.</p>
+                            <p class="price">$27.000</p>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1626806787426-5910811b6325?w=500" alt="Mascarilla" class="product-img">
+                        <div class="product-info">
+                            <h3>Mascarilla de Arcilla Rosa</h3>
+                            <p class="desc">Desintoxica e ilumina tu piel profundamente una vez por semana.</p>
+                            <p class="price">$31.000</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contacto" class="tab-content">
+                <h2>Contáctanos</h2>
+                <p>¿Tienes dudas sobre algún producto o pedido? Escríbenos directamente por cualquiera de nuestros canales oficiales.</p>
+                <div class="contact-box">
+                    <p>📧 <strong>Correo:</strong> ventas@bellezarosada.com</p>
+                    <p>💬 <strong>WhatsApp:</strong> +57 300 123 4567</p>
+                    <p>📍 <strong>Ubicación:</strong> Soacha, Cundinamarca</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2026 <strong>Belleza Rosada</strong>. Todos los derechos reservados.</p>
+                <p class="autor">Creado por: <strong>Alysson Penagos and Sofia Herrera- Grado Décimo</strong></p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
